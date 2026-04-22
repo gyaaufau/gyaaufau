@@ -15,7 +15,7 @@ Mobile Engineer focused on building polished Flutter apps with clean architectur
 - Mobile Engineer specializing in Flutter and Dart.
 - I care about clean UI, smooth performance, maintainable code, and practical product thinking.
 - Comfortable building apps from idea to release: UI, state management, API integration, local storage, and deployment flow.
-- Also enjoy working with backend services, developer tooling, and automation when the product needs it.
+- Also enjoy working on backend services, APIs, developer tooling, and automation when the product needs it.
 
 ## Core Stack
 
@@ -38,10 +38,9 @@ Mobile Engineer focused on building polished Flutter apps with clean architectur
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=fff)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=fff)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=fff)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=fff)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=fff)
 
 </div>
 
@@ -77,7 +76,7 @@ Mobile Engineer focused on building polished Flutter apps with clean architectur
 
 - Flutter apps with clean UX and predictable architecture.
 - Mobile features that feel fast, simple, and reliable.
-- API-driven products with good error handling and useful state flows.
+- Backend-backed mobile products with clean APIs and good error handling.
 - Small tools and automations that make developer work easier.
 
 ## Connect
